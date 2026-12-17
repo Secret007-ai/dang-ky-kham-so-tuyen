@@ -1,0 +1,1 @@
+{"name":"dang-ky-kham-so-tuyen","version":"1.0.0","private":true,"engines":{"node":">=18"},"dependencies":{"@supabase/supabase-js":"^2.50.0"}}
