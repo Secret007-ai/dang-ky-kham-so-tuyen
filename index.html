@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Đề nghị hướng dẫn khám sơ tuyển sức khỏe</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><small>CỔNG TIẾP NHẬN ĐỀ NGHỊ THAM KHẢO</small><h1>ĐĂNG KÝ KHÁM SƠ TUYỂN<br>SỨC KHỎE NGHĨA VỤ QUÂN SỰ</h1><p>Biểu mẫu gửi yêu cầu liên hệ, hướng dẫn thủ tục</p></header>
+<main><h2>Thông tin người đề nghị</h2><p class="muted">Các trường có dấu * là bắt buộc.</p>
+<form id="form"><label>Họ và tên *<input name="fullName" maxlength="120" required></label>
+<div class="grid"><label>Ngày sinh *<input name="dob" type="date" required></label><label>Số điện thoại *<input name="phone" type="tel" maxlength="20" required></label></div>
+<label>Email (không bắt buộc)<input name="email" type="email" maxlength="160"></label>
+<label>Địa chỉ cư trú *<input name="address" maxlength="250" required placeholder="Xã/phường, tỉnh/thành phố"></label>
+<label>Nghề nghiệp / trình độ học vấn<input name="education" maxlength="160"></label>
+<label>Nội dung đề nghị *<textarea name="message" maxlength="1500" required>Tôi đề nghị được hướng dẫn về thủ tục đăng ký và tham gia khám sơ tuyển sức khỏe nghĩa vụ quân sự theo quy định.</textarea></label>
+<div class="notice"><b>Lưu ý:</b> Đây là biểu mẫu tham khảo do cá nhân/tổ chức tự vận hành, không phải cổng thông tin chính thức và không thay thế thủ tục của cơ quan nhà nước. Không nhập bệnh án, chẩn đoán hoặc thông tin sức khỏe nhạy cảm.</div>
+<label class="check"><input type="checkbox" name="consent" value="yes" required> Tôi xác nhận thông tin chính xác và đồng ý gửi để được liên hệ.</label>
+<div class="trap"><input name="website" tabindex="-1" autocomplete="off"></div><button id="send">GỬI ĐỀ NGHỊ</button><p id="status" role="status"></p></form></main><footer>Vui lòng liên hệ cơ quan quân sự địa phương để được hướng dẫn thủ tục chính thức.</footer><script src="/form.js"></script></body></html>
